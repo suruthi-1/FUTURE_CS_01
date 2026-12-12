@@ -1,0 +1,11 @@
+# Nmap 7.993 scan initiated Sat Dec 12 20:07:16 2026 as: nmap -sV -T3 -oN evidence\\nmap_service_scan.txt testasp.vulnweb.com
+Nmap scan report for testasp.vulnweb.com (44.238.29.244)
+Host is up (0.23s latency).
+rDNS record for 44.238.29.244: ec2-44-238-29-244.us-west-2.compute.amazonaws.com
+Not shown: 999 filtered tcp ports (no-response)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Microsoft IIS httpd 8.5
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 12 20:08:02 2026 -- 1 IP address (1 host up) scanned in 46.03 seconds

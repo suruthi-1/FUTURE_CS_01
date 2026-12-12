@@ -1,0 +1,22 @@
+# Nmap 7.993 scan initiated Sat Dec 12 20:09:52 2026 as: nmap -p 80,443 --script http-headers,http-server-header -oN evidence\\nmap_headers.txt testasp.vulnweb.com
+Nmap scan report for testasp.vulnweb.com (44.238.29.244)
+Host is up (0.23s latency).
+rDNS record for 44.238.29.244: ec2-44-238-29-244.us-west-2.compute.amazonaws.com
+
+PORT    STATE    SERVICE
+80/tcp  open     http
+|_http-server-header: Microsoft-IIS/8.5
+| http-headers: 
+|   Cache-Control: private
+|   Content-Type: text/html
+|   Server: Microsoft-IIS/8.5
+|   Set-Cookie: ASPSESSIONIDCCATRBQD=PCECMHCCEHIKBODDMGFPFEJD; path=/
+|   X-Powered-By: ASP.NET
+|   Date: Sat, 12 Dec 2026 14:39:55 GMT
+|   Connection: close
+|   Content-Length: 1208
+|   
+|_  (Request type: GET)
+443/tcp filtered https
+
+# Nmap done at Sat Dec 12 20:09:56 2026 -- 1 IP address (1 host up) scanned in 4.81 seconds
