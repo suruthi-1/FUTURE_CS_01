@@ -61,6 +61,22 @@ No exploitation was attempted. Findings are based only on what the site openly r
 | F10 | Internal template comments left in page source | Low |
 | F11 | Outdated page markup (HTML 4.01) | Low |
 
+## Dashboard
+
+An interactive dashboard presents the same findings in a working format: summary numbers, a severity chart, High / Medium / Low filters, a what-why-fix view for every finding, and an action plan.
+
+*Live*: https://suruthi-1.github.io/FUTURE_CS_01/dashboard/
+Source: dashboard/index.html (a single static page, no installation needed; open it in any browser)
+
+*Designed for*: an example small web agency that maintains client websites and needs security results in plain language. The agency is imagined for this exercise.
+
+## How it helps the workflow:
+
+- Overall risk is visible in seconds
+- Filters put the urgent High findings first
+- Each finding opens to what it is, why it matters and the fix, so explanations do not have to be rewritten for each client
+- The action plan turns findings straight into tasks
+
 ## Key tool results
 
 **Nmap service scan** (`evidence/nmap_service_scan.txt`)
