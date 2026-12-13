@@ -8,9 +8,6 @@
 
 A passive, read-only security assessment of a public demonstration website, written for a non-technical business audience.
 
-**Prepared by:** Suruthi D
-**Assessment dates:** 30 November 2026 and 12 December 2026
-**Final report:** [`report/Vulnerability_Assessment_Report.pdf`](report/Vulnerability_Assessment_Report.pdf)
 
 ## Website tested
 
